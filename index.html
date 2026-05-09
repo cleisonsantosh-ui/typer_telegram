@@ -37,11 +37,11 @@
 
   <!-- Microsoft Clarity -->
   <script type="text/javascript">
-      (function(c,l,a,r,i,t,y){
-          c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-          t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-          y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-      })(window, document, "clarity", "script", "wo71u9b4p0");
+    (function (c, l, a, r, i, t, y) {
+      c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments) };
+      t = l.createElement(r); t.async = 1; t.src = "https://www.clarity.ms/tag/" + i;
+      y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
+    })(window, document, "clarity", "script", "wo71u9b4p0");
   </script>
 
   <!-- Fonts -->
@@ -96,7 +96,7 @@
         align-self: center;
         border-radius: 20px;
         overflow: hidden;
-        border: 1px solid rgba(255,255,255,0.05);
+        border: 1px solid rgba(255, 255, 255, 0.05);
       }
     }
 
@@ -152,7 +152,9 @@
       scroll-behavior: smooth;
     }
 
-    .chat-window::-webkit-scrollbar { width: 0; }
+    .chat-window::-webkit-scrollbar {
+      width: 0;
+    }
 
     .row {
       display: flex;
@@ -168,8 +170,13 @@
       transform: translateY(0);
     }
 
-    .row.left { align-self: flex-start; }
-    .row.right { align-self: flex-end; }
+    .row.left {
+      align-self: flex-start;
+    }
+
+    .row.right {
+      align-self: flex-end;
+    }
 
     .bubble {
       padding: 10px 14px;
@@ -209,8 +216,18 @@
     }
 
     @keyframes dots {
-      0%, 80%, 100% { transform: scale(0.7); opacity: 0.4; }
-      40% { transform: scale(1.1); opacity: 1; }
+
+      0%,
+      80%,
+      100% {
+        transform: scale(0.7);
+        opacity: 0.4;
+      }
+
+      40% {
+        transform: scale(1.1);
+        opacity: 1;
+      }
     }
 
     .actions-container {
@@ -221,7 +238,9 @@
       gap: 10px;
     }
 
-    .actions-container.hidden { display: none; }
+    .actions-container.hidden {
+      display: none;
+    }
 
     .action-btn {
       width: 100%;
@@ -240,9 +259,20 @@
       gap: 10px;
     }
 
-    .btn-primary { background: var(--tg-accent); color: #fff; }
-    .btn-secondary { background: rgba(255,255,255,0.05); color: var(--tg-text-muted); }
-    .btn-success { background: #4fae4e; color: #fff; }
+    .btn-primary {
+      background: var(--tg-accent);
+      color: #fff;
+    }
+
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.05);
+      color: var(--tg-text-muted);
+    }
+
+    .btn-success {
+      background: #4fae4e;
+      color: #fff;
+    }
 
     .input-mock {
       padding: 12px 16px 24px;
@@ -260,7 +290,7 @@
   <div class="app-container">
     <div class="header">
       <div class="avatar-box">
-        <img src="media/perfil_typer.webp" class="avatar-img" alt="Sofia">
+        <img src="media/logo_chat.jpeg" class="avatar-img" alt="Sofia">
       </div>
       <div class="info-box">
         <span class="name">Sofia 🔒</span>
@@ -341,7 +371,7 @@
       await wait(500);
       await showTyping(800);
       addMsg("Oi! Antes de eu te liberar o acesso ao meu canal privado do Telegram...");
-      
+
       await wait(1200);
       await showTyping(1000);
       addMsg("Preciso ter certeza de que você é o tipo de pessoa que eu quero lá dentro.");
@@ -407,10 +437,10 @@
       addMsg("Te vejo do outro lado! 💋");
       await wait(600);
       showButtons([
-        { 
-          type: 'link', 
-          label: "ENTRAR NO CANAL AGORA 🔓", 
-          url: 'https://t.me/sofiaa_apertadinha_bot' 
+        {
+          type: 'link',
+          label: "ENTRAR NO CANAL AGORA 🔓",
+          url: 'https://t.me/sofiaa_apertadinha_bot'
         }
       ]);
     }
@@ -418,4 +448,5 @@
     run();
   </script>
 </body>
+
 </html>
